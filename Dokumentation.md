@@ -1,10 +1,9 @@
 **Call To Action**
 _Navigation_
-- Bli biodlare/medlem.
-- För medlemmar/biodlare.
-- Aktiviteter
+- Nyheter/För medlemmar
+- För intresserade
+- Produkter
 - Galleri, visa vad som görs osv.
-- Köp honung/böcker, (eventuellt andra produkter).
 - Kontakta oss 
 
 **Idéer**
